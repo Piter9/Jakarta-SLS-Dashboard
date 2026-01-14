@@ -1,7 +1,7 @@
 var size = 0;
 var placement = 'point';
 
-var style_BatasKelurahan_3 = function(feature, resolution){
+var style_BatasKelurahan_4 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
